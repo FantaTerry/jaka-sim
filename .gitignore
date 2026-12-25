@@ -1,4 +1,4 @@
-# 仅保留程序、依赖说明和根文档。模型、实测资料、生成文件及私有配置均在本地。
+# 程序与指定的模拟样图可以提交。模型、实测资料和私有配置留在本地。
 *
 !*/
 !/.gitignore
@@ -51,3 +51,28 @@
 **/*.zip
 **/SOURCE_SHA256
 **/__pycache__/
+
+# Reviewed synthetic PNG fixtures only
+!/samples/onboard/cartons_left_wrist_camera.png
+!/samples/onboard/cartons_right_wrist_camera.png
+!/samples/onboard/cartons_top_camera.png
+!/samples/onboard/comparison.png
+!/samples/onboard/detail.png
+!/samples/onboard/home_left_wrist_camera.png
+!/samples/onboard/home_right_wrist_camera.png
+!/samples/onboard/home_top_camera.png
+!/samples/onboard/rim_left_wrist_camera.png
+!/samples/onboard/rim_right_wrist_camera.png
+!/samples/onboard/rim_top_camera.png
+!/samples/onboard/table_left_wrist_camera.png
+!/samples/onboard/table_right_wrist_camera.png
+!/samples/onboard/table_top_camera.png
+!/samples/onboard/tags_left_wrist_camera.png
+!/samples/onboard/tags_right_wrist_camera.png
+!/samples/onboard/tags_top_camera.png
+!/samples/onboard/tote_left_wrist_camera.png
+!/samples/onboard/tote_right_wrist_camera.png
+!/samples/onboard/tote_top_camera.png
+!/samples/onboard/upper_left_wrist_camera.png
+!/samples/onboard/upper_right_wrist_camera.png
+!/samples/onboard/upper_top_camera.png
